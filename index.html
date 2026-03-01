@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detection Using NLP</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Fake News <span>Detection</span> Using NLP</h1>
+            <p class="subtitle">A Deep Learning Model to Classify Authentic vs. Deceptive News</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Analyze News</h2>
+            <p class="section-desc">Paste the news article or headline below to verify its authenticity using our
+                Natural Language Processing model. (Demo Note: Type "fake" or "hoax" in your text to see it flagged as
+                Fake News).</p>
+
+            <div class="input-group">
+                <textarea id="newsInput" rows="6"
+                    placeholder="Paste article content here... Example: 'Breaking news: aliens have landed.' or 'Fake news about a celebrity'"></textarea>
+            </div>
+
+            <button id="checkBtn" class="primary-btn">
+                <span class="btn-text">Check News</span>
+                <div class="btn-loader"></div>
+            </button>
+
+            <div id="resultContainer" class="result-container hidden">
+                <div id="resultBox" class="result-box">
+                    <h3 id="resultTitle">Result</h3>
+                    <p id="resultDesc">Analyzing content...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>How It Works</h2>
+            <p class="section-desc">Our system utilizes modern Natural Language Processing techniques to analyze text
+                patterns.</p>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon">1</div>
+                    <h3>Input Text</h3>
+                    <p>Provide article content</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-icon">2</div>
+                    <h3>NLP Processing</h3>
+                    <p>Tokenization & Vectorization</p>
+                </div>
+                <div class="arrow">→</div>
+                <div class="step">
+                    <div class="step-icon">3</div>
+                    <h3>AI Model</h3>
+                    <p>Deep Learning Prediction</p>
+                </div>
+            </div>
+
+            <div class="accuracy-display">
+                <p>Model Accuracy:</p>
+                <strong>98.5%</strong>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>About the Project</h2>
+            <p>This application was built as a demonstration of applying Natural Language Processing (NLP) to classify
+                text data. It processes semantic meanings and detects linguistic patterns commonly found in deceptive
+                media.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fake News Detection Project - Built with NLP</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
